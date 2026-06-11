@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Daily Forge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-form {
+            background: rgba(0, 153, 255, 0.05);
+            padding: 2rem;
+            border: 2px solid var(--neon-blue);
+            margin: 2rem 0;
+            box-shadow: 0 0 15px rgba(0, 153, 255, 0.2), inset 0 0 15px rgba(0, 153, 255, 0.05);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--neon-green);
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--neon-blue);
+            background-color: rgba(10, 20, 40, 0.8);
+            color: var(--text-light);
+            font-family: var(--font-tech);
+            font-size: 0.9rem;
+            transition: all 300ms ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--neon-cyan);
+            box-shadow: 0 0 10px rgba(0, 217, 255, 0.3), inset 0 0 10px rgba(0, 217, 255, 0.1);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: var(--text-muted);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 0.75rem;
+            background: linear-gradient(90deg, var(--neon-cyan), var(--neon-blue));
+            color: var(--blueprint-bg);
+            font-weight: 700;
+            border: 2px solid var(--neon-cyan);
+            cursor: pointer;
+            font-size: 0.75rem;
+            font-family: var(--font-mono);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 300ms ease;
+            text-shadow: 0 0 5px rgba(0, 217, 255, 0.3);
+        }
+
+        .form-submit:hover {
+            background: linear-gradient(90deg, var(--neon-green), var(--neon-cyan));
+            box-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+            border-color: var(--neon-green);
+        }
+
+        .contact-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .contact-info-box {
+            padding: 1.5rem;
+            background: rgba(0, 153, 255, 0.05);
+            border: 2px solid var(--neon-blue);
+            transition: all 300ms ease;
+            box-shadow: 0 0 10px rgba(0, 153, 255, 0.1);
+        }
+
+        .contact-info-box:hover {
+            background: rgba(0, 217, 255, 0.1);
+            border-color: var(--neon-cyan);
+            box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+        }
+
+        .contact-info-box h3 {
+            font-family: var(--font-mono);
+            color: var(--neon-green);
+            margin-bottom: 0.75rem;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .contact-info-box p {
+            margin: 0;
+            color: var(--text-muted);
+            font-family: var(--font-tech);
+            font-size: 0.9rem;
+        }
+
+        .contact-info-box a {
+            color: var(--neon-cyan);
+            text-decoration: none;
+            transition: all 300ms ease;
+            border-bottom: 1px solid var(--neon-cyan);
+        }
+
+        .contact-info-box a:hover {
+            color: var(--neon-green);
+            border-bottom-color: var(--neon-green);
+            text-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <!-- Blueprint Grid Background -->
+    <div class="blueprint-grid"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">DAILY FORGE</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">
+                    <span class="nav-line"></span>
+                    Home
+                </a>
+                <a href="about.html" class="nav-link">
+                    <span class="nav-line"></span>
+                    About
+                </a>
+                <a href="contact.html" class="nav-link active">
+                    <span class="nav-line"></span>
+                    Contact
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="article-wrapper">
+        <article class="article-container">
+            <div class="article-header">
+                <div class="article-meta">
+                    <span class="meta-category">CONTACT US</span>
+                </div>
+                <h1 class="article-title">GET IN TOUCH</h1>
+                <p class="article-subtitle">Connect with our team at Daily Forge</p>
+            </div>
+
+            <div class="article-divider"></div>
+
+            <div class="article-content">
+                <section class="content-section">
+                    <h2 class="section-title">Send Us a Message</h2>
+                    <p>
+                        Have questions about our products or services? Want to schedule a consultation? Fill out the form below and our team will respond promptly.
+                    </p>
+
+                    <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inquiry-type">Inquiry Type *</label>
+                            <select id="inquiry-type" name="inquiry-type" required>
+                                <option value="">Select an inquiry type</option>
+                                <option value="firearms">Firearms</option>
+                                <option value="cigars">Premium Cigars</option>
+                                <option value="coffee">Artisan Coffee</option>
+                                <option value="gunsmithing">Gunsmithing Services</option>
+                                <option value="events">Events & Education</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" placeholder="Tell us how we can help..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="form-submit">Send Message</button>
+                    </form>
+                </section>
+
+                <div class="article-divider"></div>
+
+                <section class="content-section">
+                    <h2 class="section-title">Other Contact Methods</h2>
+                    <p>
+                        Prefer to reach us directly? Use the following contact information:
+                    </p>
+                    <div class="contact-info-grid">
+                        <div class="contact-info-box">
+                            <h3>Email</h3>
+                            <p>
+                                <a href="mailto:info@dailyforge.com">info@dailyforge.com</a>
+                            </p>
+                        </div>
+                        <div class="contact-info-box">
+                            <h3>Phone</h3>
+                            <p>
+                                <a href="tel:+15551234567">+1 (555) 123-4567</a>
+                            </p>
+                        </div>
+                        <div class="contact-info-box">
+                            <h3>Location</h3>
+                            <p>
+                                Davie, Florida<br>
+                                United States
+                            </p>
+                        </div>
+                        <div class="contact-info-box">
+                            <h3>Hours</h3>
+                            <p>
+                                Monday - Friday<br>
+                                10:00 AM - 8:00 PM<br>
+                                Saturday - Sunday<br>
+                                11:00 AM - 6:00 PM
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="article-divider"></div>
+
+                <section class="content-section">
+                    <p style="font-size: 0.85rem; color: var(--text-muted); text-align: center;">
+                        We typically respond to inquiries within 24 hours. Thank you for your interest in Daily Forge.
+                    </p>
+                </section>
+            </div>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>DAILY FORGE</h3>
+                    <p>A specialty retail destination offering premium cigars, firearms, and artisan coffee. Located in Davie, Florida, we provide gunsmithing services, educational events, and a welcoming lounge environment for enthusiasts.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="footer-copyright">© 2026 Daily Forge. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            if (!name || !email || !message) {
+                alert('Please fill in all required fields');
+                return;
+            }
+
+            alert('Thank you for your message. Our team will contact you shortly.');
+            form.reset();
+        }
+    </script>
+</body>
+</html>
